@@ -39,7 +39,7 @@ outputs:
         - cuda-cudart-dev
         - cuda-driver-dev
         - cuda-version ${{ cuda_compiler_version }}.*
-        - nccl >=2.30.7
+        - nccl >=2.32.3
         - nccl
       ignore_run_exports:
         by_name:
